@@ -1,6 +1,6 @@
 {
-    "version":  "1.11.2",
+    "version":  "1.11.3",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
-    "released":  "2026-11-03",
-    "notes":  "Updating now always switches you to the new version, even when an older copy was still running in the background, so games no longer open on a second screen after updating."
+    "released":  "2026-11-06",
+    "notes":  "PAC Runner 2.1.0: every 1000 points now earns an extra life, with a golden celebration where you stand, so longer runs can reach higher mazes. The update check, installer and all 9 real-Edge suites pass."
 }
