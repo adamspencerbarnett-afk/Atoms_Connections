@@ -1,6 +1,6 @@
 {
-    "version":  "1.12.2",
+    "version":  "1.12.3",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
     "released":  "2026-11-29",
-    "notes":  "PAC Runner 2.4.0: the runner\u0027s legs really run now, the ghosts leave glowing trails and wisps, and you can sprint (hold Shift, Space or a joystick button) until you\u0027re tired, when the ghosts get faster than you. Opened chests stay open, and caught monsters spiral into you for points."
+    "notes":  "PAC Runner 2.5.0: the dark monsters now do the chasing. Open a treasure chest and they turn into cute ghosts you can catch for points, until they blink back into monsters."
 }
