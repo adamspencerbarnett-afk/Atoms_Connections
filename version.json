@@ -1,6 +1,6 @@
 {
-    "version":  "1.12.0",
+    "version":  "1.12.1",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
     "released":  "2026-11-29",
-    "notes":  "Your posts, chats, photos, friends and account are now saved by Atom\u0027s Connections on this PC instead of inside the web browser, so clearing your browser, switching browsers or updating keeps everything. The first start moves what your browser holds once. Only one browser at a time can have it open."
+    "notes":  "PAC Runner 2.3.0: mazes without lone wall pieces or dead ends, easier corners (a turn pressed a moment late still works), painted ghosts that turn into monsters when you open a treasure chest, a painted runner, new coins and chests. Also fixed: the game could stop right after opening."
 }
