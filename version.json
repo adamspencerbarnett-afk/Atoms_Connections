@@ -1,6 +1,6 @@
 {
-    "version":  "1.11.4",
+    "version":  "1.12.0",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
     "released":  "2026-11-29",
-    "notes":  "PAC Runner 2.2.0: play with a USB joystick or gamepad (plug it in and press any button), grab the bonus gems before they fade, ghosts now fall back for a short breather between chases, coin runs ring higher and higher, and the extra-life jingle now plays right when you earn it. Also fixed: at the start of a round, pressing the direction you last used was ignored."
+    "notes":  "Your posts, chats, photos, friends and account are now saved by Atom\u0027s Connections on this PC instead of inside the web browser, so clearing your browser, switching browsers or updating keeps everything. The first start moves what your browser holds once. Only one browser at a time can have it open."
 }
