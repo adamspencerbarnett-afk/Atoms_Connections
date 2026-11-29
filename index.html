@@ -516,8 +516,11 @@ footer .links{display:flex;flex-wrap:wrap;gap:18px}
 
   const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 
-  // Downloads: up to 3 a day from this browser, so a double click doesn't fill someone's Downloads folder.
+  // Downloads: up to 3 a day from this browser, so a double click doesn't fill someone's Downloads folder. The count
+  // is per version: when a new version is published (version.json), it starts over, so everyone can get it right away.
   const DL_MAX = 3, today = () => new Date().toDateString();
+  let latest = null;
+  fetch('version.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(j => { if (j && typeof j.version === 'string') latest = j.version; }).catch(() => {});
   let noteTimer = 0;
   function note(text) {
     let n = document.querySelector('.dl-note');
@@ -527,9 +530,9 @@ footer .links{display:flex;flex-wrap:wrap;gap:18px}
   document.addEventListener('click', e => {
     const a = e.target.closest('a[href$="Atoms-Connections-Setup.exe"], a[href$="Atoms-Connections.zip"]'); if (!a) return;
     const file = a.getAttribute('href').split('/').pop(), setup = file.endsWith('.exe');
-    const c = store.get('atoms-dl'), n = c && c.day === today() ? c.n : 0;
-    if (n >= DL_MAX) { e.preventDefault(); Sfx.play('deny'); note("You've already downloaded Atom's Connections " + DL_MAX + " times today. It's in your Downloads folder as " + file + ". You can download it again tomorrow."); return; }
-    store.set('atoms-dl', { day: today(), n: n + 1 });
+    const c = store.get('atoms-dl'), same = c && c.day === today() && (!latest || c.v === latest), n = same ? c.n : 0;
+    if (n >= DL_MAX) { e.preventDefault(); Sfx.play('deny'); note("You've already downloaded Atom's Connections " + DL_MAX + " times today. It's in your Downloads folder as " + file + ". You can download it again tomorrow, or as soon as a new version is out."); return; }
+    store.set('atoms-dl', { day: today(), n: n + 1, v: latest || (c && c.v) || null });
     count('hit', 'downloads');
     note(n > 0 ? 'Downloading again. Your earlier copy is in your Downloads folder too.' : setup ? 'Downloading ' + file + '. When it finishes, open it to install. If your browser asks, choose Keep.' : 'Downloading ' + file + '. Unzip it, then double-click AtomsConnections.');
   });
