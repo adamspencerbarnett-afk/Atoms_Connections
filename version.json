@@ -1,6 +1,6 @@
 {
-    "version":  "1.11.3",
+    "version":  "1.11.4",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
-    "released":  "2026-11-06",
-    "notes":  "PAC Runner 2.1.0: every 1000 points now earns an extra life, with a golden celebration where you stand, so longer runs can reach higher mazes. The update check, installer and all 9 real-Edge suites pass."
+    "released":  "2026-11-29",
+    "notes":  "PAC Runner 2.2.0: play with a USB joystick or gamepad (plug it in and press any button), grab the bonus gems before they fade, ghosts now fall back for a short breather between chases, coin runs ring higher and higher, and the extra-life jingle now plays right when you earn it. Also fixed: at the start of a round, pressing the direction you last used was ignored."
 }
