@@ -1,6 +1,6 @@
 {
-    "version":  "1.20.0",
+    "version":  "1.20.1",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
     "released":  "2026-11-30",
-    "notes":  "PAC Runner 2.17.0: a new dashboard at the top, with an angled deck and framed Sprint, Power and Menu. In games with friends, the other players now show in a column at the right of the maze, with their points and lives. The bar above a game lists only the other players."
+    "notes":  "A cleaner screen in games: the bar above a game shows just its icon (no repeated name) and the line under it is gone. PAC Runner 2.17.1: the start of a level shows only the round."
 }
