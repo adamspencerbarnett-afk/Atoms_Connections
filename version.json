@@ -1,6 +1,6 @@
 {
-    "version":  "1.15.0",
+    "version":  "1.16.0",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
     "released":  "2026-11-30",
-    "notes":  "PAC Runner 2.8.0: the maze now starts small and grows every 3 levels, from a quick 21 x 13 at level 1 to a sprawling 41 x 25 from level 19. Every hall is now exactly one coin wide: no more open patches."
+    "notes":  "PAC Runner 2.10.0: four new painted stone mazes (Stone Ruins, Mossy Keep, Lost Outpost, Beacon Road) join the neon ones, a new look every round. You can now play as the painted girl. The gnome takes longer steps instead of blurring his legs at high speed."
 }
