@@ -1,6 +1,6 @@
 {
-    "version":  "1.13.1",
+    "version":  "1.14.0",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
     "released":  "2026-11-29",
-    "notes":  "Plugins: you can now drop a .atomplugin file on the Plugins page to add it, and adding a plugin you had archived brings it back to your list."
+    "notes":  "PAC Runner 2.7.0: from level 11 some mazes have side rooms to clear for treasure (mind the sleeping gnome), later with rooms inside rooms, and from level 16 an hourglass that slows everything down for a minute. Side tunnels now start at level 6. Plugins: Add from a file now works every time and tells you what happened."
 }
