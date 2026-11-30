@@ -1,6 +1,6 @@
 {
-    "version":  "1.13.0",
+    "version":  "1.13.1",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
     "released":  "2026-11-29",
-    "notes":  "PAC Runner 2.6.0: every round takes you somewhere new (Neon Grid, Cyber City, Candyland, Old Town, Wasteland) and gets faster with no limit. Ghost labs move around, some mazes have side tunnels to the other side, and you can pick the classic or painted runner."
+    "notes":  "Plugins: you can now drop a .atomplugin file on the Plugins page to add it, and adding a plugin you had archived brings it back to your list."
 }
