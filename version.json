@@ -1,6 +1,6 @@
 {
-    "version":  "1.18.0",
+    "version":  "1.19.0",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
     "released":  "2026-11-30",
-    "notes":  "PAC Runner 2.15.0: your score no longer drops when you shop (points to spend are counted separately), and your ten best games and highest level are remembered under High scores. Esc or Select now opens one window with the store, How to play and High scores. The new Menu button holds your runner, settings (sound, volume, joystick vibration, screen shake) and saved games. The painted girl now shows her back and steps properly when running up. Round and speed sit beside your card. Play with... no longer closes your game if you cancel."
+    "notes":  "PAC Runner 2.16.0: the thin glowing maze walls are now much wider and easier to see. Joysticks turn better: the stick registers a turn from a smaller push, a sloppy push no longer counts as a diagonal, and a diagonal you keep holding takes the next opening too."
 }
