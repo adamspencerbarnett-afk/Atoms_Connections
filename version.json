@@ -1,6 +1,6 @@
 {
-    "version":  "1.12.3",
+    "version":  "1.13.0",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
     "released":  "2026-11-29",
-    "notes":  "PAC Runner 2.5.0: the dark monsters now do the chasing. Open a treasure chest and they turn into cute ghosts you can catch for points, until they blink back into monsters."
+    "notes":  "PAC Runner 2.6.0: every round takes you somewhere new (Neon Grid, Cyber City, Candyland, Old Town, Wasteland) and gets faster with no limit. Ghost labs move around, some mazes have side tunnels to the other side, and you can pick the classic or painted runner."
 }
