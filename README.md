@@ -34,6 +34,7 @@ Share photos, videos, links, and thoughts in a feed. Chat one-to-one or in small
 - Posts and messages travel while you both have the app open. If someone is away, things wait and arrive the next time you're both online.
 - **Settings → Back up now** saves your photos, posts, and chats into your Pictures and Documents folders, plus a password-locked restore file for moving to a new computer. Do this now and then.
 - The **Online / Offline** switch at the top disconnects you completely.
+- Files you send (text of every kind, PDFs, Word and Excel documents, e-books) are made much smaller first with Ultra Encode's own B3F2 encoders, and checked by unpacking them again. A PDF arrives as a smaller copy with the same pages; signed, tagged and password-protected PDFs are never changed. **Settings → Ultra compression** turns this off or keeps every PDF byte for byte.
 
 ### Sharing it with family and friends
 

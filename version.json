@@ -1,6 +1,6 @@
 {
-    "version":  "1.21.0",
+    "version":  "1.22.0",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
-    "released":  "2026-11-30",
-    "notes":  "PAC Runner 2.18.0: the Esc / Select pause window now has Runner and Settings pages, so you can change your runner, sound, volume, joystick vibration and screen shake without leaving the pause. The coloured circle under your runner is gone when you play alone."
+    "released":  "2026-12-02",
+    "notes":  "Ultra compression: text files, PDFs, Word and Excel documents you send in a chat or keep in a File Box are now packed much smaller before they are encrypted. Text and documents come back exactly as they were; a PDF is sent as a smaller copy with the same pages. Both can be switched off in Settings, under Ultra compression. A GIF that does not move is now sent as a WebP picture."
 }
