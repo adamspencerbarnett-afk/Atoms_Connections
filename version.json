@@ -1,6 +1,6 @@
 {
-    "version":  "1.26.0",
+    "version":  "1.27.0",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
     "released":  "2026-12-09",
-    "notes":  "New in the Community Center: community plugins. Tap Make a plugin, copy the instructions into any AI chat and say what you want; it makes the files. Zip them, then My place, Add a plugin: it is checked, made safe and shared at once. Each item now has a Live switch to take it off or put it back. Plugins are pages only: no code in them runs."
+    "notes":  "New: a privacy statement. It explains what stays on your PC, what goes straight to your family and friends, and exactly what your PC passes along for others (small notices with no names, words or pictures). It is shown when you install or update, with a box to tick, is included as PRIVACY.txt, and is at atomsconnections.com/privacy.html."
 }
