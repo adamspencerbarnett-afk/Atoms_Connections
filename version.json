@@ -1,6 +1,6 @@
 {
-    "version":  "1.25.0",
+    "version":  "1.26.0",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
     "released":  "2026-12-09",
-    "notes":  "Community Center places now open directly from their owner\u0027s PC, so visits work again. An item can have its own web page, and My place has a guide to making one. Kept items show Updated when their owner changes them. New: the app keeps passing things along for your family and friends while it is closed, and starts with Windows to do so; the switch is in Settings, under Privacy \u0026 connection. Invites are accepted while you are away. The user agreement has a new section 7 on how this works, shown when you update."
+    "notes":  "New in the Community Center: community plugins. Tap Make a plugin, copy the instructions into any AI chat and say what you want; it makes the files. Zip them, then My place, Add a plugin: it is checked, made safe and shared at once. Each item now has a Live switch to take it off or put it back. Plugins are pages only: no code in them runs."
 }

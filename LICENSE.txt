@@ -33,8 +33,8 @@ Please read these few terms; they are short and plain on purpose.
    start.
 
 5. OWNERSHIP
-   Atom's Connections, its name, and all of its contents (including the
-   compression helper AtomsCodec.exe and the B3F2 encoders inside it) are
+   Atom's Connections, its name, and all of its contents, including every
+   program, helper and technology that comes with it, are
    the property of Ultra Encode, LLC, created by its founder Adam S.
    Barnett, and remain so. Nothing in this agreement gives you ownership of any part of
    it; it gives you permission to use and share it as described above.
