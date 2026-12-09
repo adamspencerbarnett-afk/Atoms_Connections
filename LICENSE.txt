@@ -41,18 +41,67 @@ Please read these few terms; they are short and plain on purpose.
 
 6. YOUR DATA IS YOURS
    The software stores your posts, photos, messages, and keys only on your
-   own device, encrypted, and sends them only to the people you have
-   connected with. Ultra Encode, LLC does not collect, receive, or have
-   access to any of it. Music you add is kept the same way; share only
-   music you own, and only with your family and friends.
+   own device, encrypted. Your chats, calls, and Family & Friends posts go
+   only to the people you have connected with. What you choose to post to
+   the community feeds or put in your place in the Community Center is
+   meant to be seen by people beyond them. Ultra Encode, LLC does not
+   collect, receive, or have access to any of it. Music you add is kept
+   the same way; share only music you own, and only with your family and
+   friends.
 
-7. NO WARRANTY
+7. HOW THE SYSTEM WORKS, AND WHAT YOU AGREE YOUR PC MAY DO
+   Atom's Connections has no central server that holds or carries
+   anyone's things. The people who use it are the system: each PC does a
+   small share of the work. By installing or updating it, you agree to
+   the following.
+
+   a. Your PC connects directly to other PCs. It connects straight to
+      the PCs of your family and friends, to a place you search for or
+      visit in the Community Center, and to someone you subscribe to.
+      Everything sent is encrypted. As with any website or online game,
+      a PC you connect with can see your PC's internet address, which
+      shows a rough area and an internet company, not your name or street.
+      An outside introduction service helps two PCs find each other; it
+      sees addresses, never content.
+
+   b. Your PC passes small things along for others. While the community
+      feeds or the Community Center are switched on, your PC receives
+      small notices (a few hundred bytes each: that a post or a place
+      exists, and how to find it) from your family and friends and passes
+      them on to your other family and friends, as theirs do for you.
+      With "Let friends reach each other through this PC" on, it also
+      passes encrypted bytes between two of your friends who cannot
+      connect to each other; it cannot read them and keeps nothing.
+
+   c. It keeps doing this while the app is closed. With "Keep passing
+      along when the app is closed" on, which is how it is installed,
+      Atom's Connections starts when Windows starts and keeps running out
+      of sight after you close its window. Your family and friends can
+      still reach your PC (their messages arrive and wait for you), your
+      place stays open to visitors, and the small notices keep moving. It
+      uses some of your PC's memory and a little of your internet
+      connection. It shows nothing and plays no sound while closed.
+
+   d. You stay in control. Each of these has a switch in Settings: the
+      community feeds and the Community Center (Settings, Feeds), and
+      passing along for friends and while the app is closed (Settings,
+      Privacy & connection). With "Keep passing along when the app is
+      closed" off, nothing is sent or received while the app is closed
+      and it does not start with Windows. Uninstalling removes it.
+
+   e. Things from people you don't know. The community feeds and the
+      Community Center show posts, places, and pages made by people who
+      are not your family and friends. Nobody checks them before you see
+      them. You can Hide and Block, and you can switch these parts off.
+      Ultra Encode, LLC is not responsible for what other people share.
+
+8. NO WARRANTY
    Atom's Connections is provided "as is", without warranty of any kind,
    express or implied. It is shared in good faith; you use it at your own
    risk, and Ultra Encode, LLC is not liable for any loss or damage arising
    from its use, including loss of data. Please keep backups.
 
-8. BETA SOFTWARE
+9. BETA SOFTWARE
    Atom's Connections is still in development and is being beta tested.
    Features may change, and you may run into problems. By using it, you
    recognize this, and we ask that you help make it better: send detailed
@@ -60,7 +109,7 @@ Please read these few terms; they are short and plain on purpose.
    and anything you would want added or changed to atomsconnections@gmail.com.
    During the beta it is intended for Windows laptops and desktop PCs.
 
-9. ENDING THE AGREEMENT
+10. ENDING THE AGREEMENT
    This permission ends automatically if you break any of these terms.
    Nothing else is required of you; simply stop using the software.
 

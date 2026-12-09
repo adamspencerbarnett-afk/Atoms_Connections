@@ -1,6 +1,6 @@
 {
-    "version":  "1.24.0",
+    "version":  "1.25.0",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
-    "released":  "2026-12-08",
-    "notes":  "New, in beta: the Community Center. Open a place of your own with up to 12 items, each with its own picture card. Find places near you or by kind, visit them live from their owner\u0027s PC, and keep what you like in My collection. Hide or Block any place you don\u0027t want to see. It has a switch in Settings, under Feeds."
+    "released":  "2026-12-09",
+    "notes":  "Community Center places now open directly from their owner\u0027s PC, so visits work again. An item can have its own web page, and My place has a guide to making one. Kept items show Updated when their owner changes them. New: the app keeps passing things along for your family and friends while it is closed, and starts with Windows to do so; the switch is in Settings, under Privacy \u0026 connection. Invites are accepted while you are away. The user agreement has a new section 7 on how this works, shown when you update."
 }
