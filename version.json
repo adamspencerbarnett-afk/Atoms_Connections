@@ -1,6 +1,6 @@
 {
-    "version":  "1.27.0",
+    "version":  "1.28.0",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
     "released":  "2026-12-09",
-    "notes":  "New: a privacy statement. It explains what stays on your PC, what goes straight to your family and friends, and exactly what your PC passes along for others (small notices with no names, words or pictures). It is shown when you install or update, with a box to tick, is included as PRIVACY.txt, and is at atomsconnections.com/privacy.html."
+    "notes":  "New: a simpler Community Center. One button, Add Community Plugin, explains it and adds your plugin; each plugin shows its visits today and in all, and an X deletes it after asking. My collection no longer has a set limit, and kept items have an X too. The privacy statement now explains what runs while the app is closed and what the compression helper does, and every update shows the latest agreement and privacy statement."
 }
