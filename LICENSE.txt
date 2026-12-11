@@ -42,12 +42,14 @@ Please read these few terms; they are short and plain on purpose.
 6. YOUR DATA IS YOURS
    The software stores your posts, photos, messages, and keys only on your
    own device, encrypted. Your chats, calls, and Family & Friends posts go
-   only to the people you have connected with. What you choose to post to
-   the community feeds or put in your place in the Community Center is
-   meant to be seen by people beyond them. Ultra Encode, LLC does not
-   collect, receive, or have access to any of it. Music you add is kept
-   the same way; share only music you own, and only with your family and
-   friends.
+   only to the people you have connected with. Those people can see the
+   name and picture you chose and when you are online, and a friend can
+   introduce you by name to one of their friends. What you choose to post
+   to the community feeds or put in your place in the Community Center is
+   meant to be seen by people beyond your family and friends. Ultra
+   Encode, LLC does not collect, receive, or have access to any of it.
+   Music you add is kept the same way; share only music you own, and only
+   with your family and friends.
 
 7. HOW THE SYSTEM WORKS, AND WHAT YOU AGREE YOUR PC MAY DO
    Atom's Connections has no central server that holds or carries
@@ -62,7 +64,8 @@ Please read these few terms; they are short and plain on purpose.
       a PC you connect with can see your PC's internet address, which
       shows a rough area and an internet company, not your name or street.
       An outside introduction service helps two PCs find each other; it
-      sees addresses, never content.
+      sees addresses and which copies of the app ask to connect, never
+      content.
 
    b. Your PC passes small things along for others. While the community
       feeds or the Community Center are switched on, your PC receives
@@ -71,7 +74,10 @@ Please read these few terms; they are short and plain on purpose.
       them on to your other family and friends, as theirs do for you.
       With "Let friends reach each other through this PC" on, it also
       passes encrypted bytes between two of your friends who cannot
-      connect to each other; it cannot read them and keeps nothing.
+      connect to each other; it cannot read them and keeps nothing. So
+      that the app knows which friends you share, your PC gives each
+      friend's PC the app IDs (random numbers, not names) of your other
+      connections.
 
    c. It keeps doing this while the app is closed. With "Keep passing
       along when the app is closed" on, which is how it is installed,
@@ -81,11 +87,14 @@ Please read these few terms; they are short and plain on purpose.
       place stays open to visitors, and the small notices keep moving. It
       uses some of your PC's memory and a little of your internet
       connection. It shows nothing and plays no sound while closed.
+      Plugins do no background work while it is closed unless you allow
+      it in Settings.
 
    d. You stay in control. Each of these has a switch in Settings: the
       community feeds and the Community Center (Settings, Feeds), and
       passing along for friends and while the app is closed (Settings,
-      Privacy & connection). With "Keep passing along when the app is
+      Privacy & connection), where each thing the closed app may do has
+      its own tick box. With "Keep passing along when the app is
       closed" off, nothing is sent or received while the app is closed
       and it does not start with Windows. Uninstalling removes it.
 

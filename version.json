@@ -1,6 +1,6 @@
 {
-    "version":  "1.30.0",
+    "version":  "1.31.0",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
     "released":  "2026-12-10",
-    "notes":  "New: the app is much lighter when its window is closed. It now only keeps your connections going and draws nothing, so it uses a small part of the processor it used before. Settings, Privacy \u0026 connection has a new section, When the app is closed, with a tick box for each thing it may do while closed: carry the feeds, keep the Community Center going, let friends reach each other through this PC, send and fetch photos, videos and files, and let plugins do their background work (off until you tick it). Also: the app opens faster, and friends reconnect within seconds after you close the window."
+    "notes":  "Updated: the privacy statement and the user agreement now say more exactly what the app does: what the people you connect with can see, how a friend you share can help two PCs connect, what plugins can and cannot do, and your choices for when the app is closed. Fixed: after you reopened the app, a friend on an older version could show you as online but not reach you for minutes; and a friend whose PC went off without warning now shows as offline within seconds instead of staying online."
 }
