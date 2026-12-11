@@ -1,6 +1,6 @@
 {
-    "version":  "1.29.0",
+    "version":  "1.30.0",
     "download":  "https://atomsconnections.com/Atoms-Connections-Setup.exe",
-    "released":  "2026-12-09",
-    "notes":  "New: a simpler plugin page. One Add a plugin box (click it, or drop the .zip anywhere on the page), and each plugin card shows its Live box and who is visiting now, today and in all. Cleaner General, Interests and Subscriptions feeds: your interests sit under the tabs as chips you can add or remove, and the extra notes are gone. Fixed: muting or unmuting a video could be undone when a YouTube video was on screen or the video was scrolling into view."
+    "released":  "2026-12-10",
+    "notes":  "New: the app is much lighter when its window is closed. It now only keeps your connections going and draws nothing, so it uses a small part of the processor it used before. Settings, Privacy \u0026 connection has a new section, When the app is closed, with a tick box for each thing it may do while closed: carry the feeds, keep the Community Center going, let friends reach each other through this PC, send and fetch photos, videos and files, and let plugins do their background work (off until you tick it). Also: the app opens faster, and friends reconnect within seconds after you close the window."
 }
